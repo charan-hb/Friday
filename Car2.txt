@@ -1,0 +1,13 @@
+class Car2
+ {
+   static int car_cost=1000000;
+   static String car_model="Creta";
+   static String car_type="SUV";
+   public static void main(String[] args)
+    {
+      System.out.println("details of car:");
+      System.out.println("car_cost="+car_cost);
+      System.out.println("car_model="+car_model);
+      System.out.println("car type="+car_type);
+    }
+  }

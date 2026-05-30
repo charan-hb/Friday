@@ -1,0 +1,26 @@
+class Sample2
+{
+	int x=10;
+}
+class Demo2 extends Sample1
+{
+	void test(){
+	System.out.println("Demo...");
+	}
+}
+class Test2 extends Demo2{ 
+  void demo()
+	{
+	 System.out.println("Test...");
+	}
+}
+class Mai3 
+{
+	public static void main(String[] args) 
+	{
+		Test2 t=new Test2();
+		System.out.println(t.x);
+		t.test();
+		t.demo();
+	}
+}

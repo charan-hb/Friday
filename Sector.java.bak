@@ -1,0 +1,17 @@
+class Sector
+ {
+     void area()
+      {
+         int r=10;
+         int theta=60;
+         int area=theta*r*r;
+         System.out.println("area="+area);
+      }
+    public static void main(String[] args)
+     {
+         System.out.println("--Mainstart--");
+         new Sector().area();
+         System.out.println("--Mainend--");
+     }
+     
+  }

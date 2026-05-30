@@ -1,0 +1,8 @@
+class If
+ {
+   int age=22;
+   if(age>=20)
+    {
+      System.out.println("Eligible for voting");
+     }
+  }
